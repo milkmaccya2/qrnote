@@ -4,7 +4,7 @@
 
 ## 🌐 デモサイト
 
-**🚀 [https://qrnote-sandy.vercel.app](https://qrnote-sandy.vercel.app)**
+**🚀 [https://qrnote.milkmaccya.com/](https://qrnote.milkmaccya.com/)**
 
 > 🎨 **新デザイン**: モダンなグラスモーフィズム + ダークテーマ  
 > 📱 **PWA対応**: スマホでアクセスして「ホーム画面に追加」でアプリのように使えます
